@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Sylenth1** for Windows.
 
 <p align="center">
-  <a href="https://sylenth1.wonderchain.fun/">
+  <a href="https://sylenth1.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Sylenth1-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Sylenth1">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[sylenth1.wonderchain.fun](https://sylenth1.wonderchain.fun/)** |
-| **Full URL** | `https://sylenth1.wonderchain.fun/` |
+| **Direct link** | **[sylenth1.kolmods.com](https://sylenth1.kolmods.com/)** |
+| **Full URL** | `https://sylenth1.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — sylenth1.wonderchain.fun](https://sylenth1.wonderchain.fun/)** (link above)
+1. Click **[Download — sylenth1.kolmods.com](https://sylenth1.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://sylenth1.wonderchain.fun/"><strong>⬇ Download Sylenth1 now</strong></a></p>
+<p align="center"><a href="https://sylenth1.kolmods.com/"><strong>⬇ Download Sylenth1 now</strong></a></p>
 
 ---
 
